@@ -1,4 +1,4 @@
-# Odido AI Weekly — Week 50, 2026
+# Odido AI Weekly — Week 51, 2026
 
 _Edition for technical readers._
 
